@@ -37,7 +37,7 @@ In the second window, run:
 
 ```cmd
 .venv\Scripts\activate
-python -m streamlit run YOUR_STREAMLIT_FILE.py
+python -m streamlit run streamlit_app.py
 ```
 
 Open the **Local URL** printed in the second window to access the chat interface. Keep both windows running while using the app.
