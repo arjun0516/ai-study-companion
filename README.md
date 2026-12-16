@@ -2,6 +2,10 @@
 
 Upload PDFs, ask questions, and see which sources the app used to answer. You can study across multiple documents in one chat and revisit earlier conversations from the sidebar.
 
+##Demo
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c478c1c5-0d7b-499f-96e5-5aff6dc28d7b" />
+
+
 ## How it uses AI
 
 The app uses retrieval-augmented generation (RAG). When you ask a question, it searches your uploaded PDFs for relevant passages and sends those passages along with your question to a large language model (LLM). The model uses that context to generate an answer. Expand **Sources** below the answer to see which documents it drew from.
