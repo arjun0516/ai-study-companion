@@ -30,6 +30,22 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
+## Configure MySQL
+
+1. Start MySQL and run this command in MySQL Workbench to create the database:
+
+   ```sql
+   CREATE DATABASE IF NOT EXISTS ai_study_companion;
+   ```
+
+2. In the project folder, create a file named `.env` next to `database.py`. Add this line:
+
+   ```dotenv
+   DB_URL=mysql+pymysql://YOUR_USERNAME:YOUR_PASSWORD@localhost:3306/ai_study_companion
+   ```
+
+3. Replace `YOUR_USERNAME` and `YOUR_PASSWORD` with your local MySQL credentials. If your password contains `@`, write it as `%40` in the URL. Keep the `.env` file private.
+
 ## Run locally on Windows
 
 With MySQL configured and the project dependencies installed in `.venv`, open two Command Prompt windows in the project folder.
