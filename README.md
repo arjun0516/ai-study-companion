@@ -18,7 +18,7 @@ The app uses retrieval-augmented generation (RAG). When you ask a question, it s
 | FastAPI | Handles requests from the interface, including uploads and chat messages |
 | MySQL | Stores chats, messages, and document records |
 | SQLAlchemy | Connects the Python backend to MySQL |
-| RAG and an LLM | Retrieve relevant passages and generate answers grounded in the PDFs |
+| Qwen2.5 3B via Ollama | Generates answers locally using passages retrieved from the uploaded PDFs |
 
 ## Install dependencies on Windows
 
@@ -45,6 +45,16 @@ python -m pip install -r requirements.txt
    ```
 
 3. Replace `YOUR_USERNAME` and `YOUR_PASSWORD` with your local MySQL credentials. If your password contains `@`, write it as `%40` in the URL. Keep the `.env` file private.
+
+## Set up the local AI model
+
+Install [Ollama for Windows](https://ollama.com/download/windows) and open it. In Command Prompt, download the model used for chat answers:
+
+```cmd
+ollama pull qwen2.5:3b
+```
+
+Keep Ollama running while using the app. The backend sends questions and PDF excerpts to `http://localhost:11434/api/chat`.
 
 ## Run locally on Windows
 
