@@ -20,6 +20,16 @@ The app uses retrieval-augmented generation (RAG). When you ask a question, it s
 | SQLAlchemy | Connects the Python backend to MySQL |
 | RAG and an LLM | Retrieve relevant passages and generate answers grounded in the PDFs |
 
+## Install dependencies on Windows
+
+Open Command Prompt in the project folder. Create a virtual environment, activate it, and install the packages listed in `requirements.txt`:
+
+```cmd
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+```
+
 ## Run locally on Windows
 
 With MySQL configured and the project dependencies installed in `.venv`, open two Command Prompt windows in the project folder.
