@@ -3,8 +3,10 @@
 Upload PDFs, ask questions, and see which sources the app used to answer. You can study across multiple documents in one chat and revisit earlier conversations from the sidebar.
 
 ##Demo
+
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c478c1c5-0d7b-499f-96e5-5aff6dc28d7b" />
 
+[Watch the AI Study Companion demo on LinkedIn](YOUR_POST_LINK)
 
 ## How it uses AI
 
