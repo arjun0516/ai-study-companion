@@ -52,6 +52,7 @@ Install [Ollama for Windows](https://ollama.com/download/windows) and open it. I
 
 ```cmd
 ollama pull qwen2.5:3b
+ollama pull nomic-embed-text
 ```
 
 Keep Ollama running while using the app. The backend sends questions and PDF excerpts to `http://localhost:11434/api/chat`.
